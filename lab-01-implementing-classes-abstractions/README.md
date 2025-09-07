@@ -1,5 +1,32 @@
 # Lab 01: Implementing Classes and Abstractions 
 
+## How to Build
+
+### Building All Exercises
+```bash
+# Create build directory
+mkdir build && cd build
+
+# Configure the project
+cmake ..
+
+# Build all exercises
+make
+```
+
+### Running Exercises
+After building, executables will be available in the build directory:
+```bash
+# Run individual exercises
+./ex01/ex01    # Person class
+./ex02/ex02    # Elevator class
+./ex03/ex03    # Clock class
+./ex04/ex04    # Circle class
+./ex05/ex05    # Television class
+./ex06/ex06    # AirConditioner class
+./ex07/ex07    # Car class
+```
+
 ## Script
 
 Laboratório 01: Implementando classes (abstrações)
